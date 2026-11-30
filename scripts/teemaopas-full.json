@@ -16371,7 +16371,7 @@
       "h1": "Toimitusvahvistus",
       "tag": null,
       "shortdesc": "Sähköpostiviesti, joka lähetetään asiakkaalle kun tilaus merkitään toimitetuksi.",
-      "longdesc": "Tärkeää:\nMyCashflow'n teemajärjestelmää uudistettiin sähköpostipohjien osalta.\nTeeman sähköpostipohjat erotetaan jatkossa\nsähköpostiteemaksi\n, jolle luodaan oma teemakansio kaupan tiedostohakemistoon.\nLue lisää uudistuksesta\nja tutustu myös\nsähköpostiteemojen ohjeisiin\n.\nToimitusvahvistus lähetetään automaattisesti pikakäsittelyn yhteydessä.\nJos tilaus käsitellään manuaalisesti, viesti on lähetettävä erikseen tilaussivun\nLähetä sähköposti-ilmoitus\n-kohdasta.\nLue lisää tilauksen käsittelystä MyCashflow'ssa\n.",
+      "longdesc": "Tärkeää:\nMyCashflow'n teemajärjestelmää uudistettiin sähköpostipohjien osalta.\nTeeman sähköpostipohjat erotetaan jatkossa\nsähköpostiteemaksi\n, jolle luodaan oma teemakansio kaupan tiedostohakemistoon.\nLue lisää uudistuksesta\nja tutustu myös\nsähköpostiteemojen ohjeisiin\n.\nToimitusvahvistus lähetetään automaattisesti pikakäsittelyn yhteydessä.\nJos tilaus käsitellään manuaalisesti, viesti on lähetettävä erikseen tilaussivun\nLähetä sähköposti-ilmoitus\n-kohdasta.\nSamaa sivupohjaa käytetään myös Nouto-tyyppisten toimitustapojen tilauksien vahvistusviestin pohjana. Vahvistus lähtee, kun noudettavaksi valmis lähetys merkitään noudetuksi.\nLue lisää tilauksen käsittelystä MyCashflow'ssa\n.",
       "sections": {},
       "attribute_blocks": [],
       "tag_scope": "",
