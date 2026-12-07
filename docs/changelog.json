@@ -1,6 +1,165 @@
 {
   "entries": [
     {
+      "date": "2026-12-07T15:28:12Z",
+      "date_label": "7 December 2026",
+      "summary": "3 new tags, 22 tags updated",
+      "added": [
+        {
+          "tag": "{BundleShippingMethods}",
+          "message": "New tag {BundleShippingMethods} appeared in the theme guide."
+        },
+        {
+          "tag": "{BundleWeight}",
+          "message": "New tag {BundleWeight} appeared in the theme guide."
+        },
+        {
+          "tag": "{StockItemLocationBalance}",
+          "message": "New tag {StockItemLocationBalance} appeared in the theme guide."
+        }
+      ],
+      "removed": [],
+      "updated": [
+        {
+          "tag": "{AddOnProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{BrandNewProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{CategoryNewProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{CompatibleProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{CrossSaleProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{CustomerLastBoughtProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{LastSoldProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{LastViewedProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{NewProducts}",
+          "changes": [
+            "Long description changed",
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{PreorderProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{ProductSet}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{ProductStockDeliveryPeriod}",
+          "changes": [
+            "Short description changed",
+            "Syntax updated",
+            "Attribute added: display"
+          ]
+        },
+        {
+          "tag": "{ProductWeight}",
+          "changes": [
+            "Long description changed"
+          ]
+        },
+        {
+          "tag": "{SearchProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{SimilarProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{SparePartProducts}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{StockItemLocationQuantity}",
+          "changes": [
+            "Long description changed"
+          ]
+        },
+        {
+          "tag": "{StockItemLocations}",
+          "changes": [
+            "Long description changed"
+          ]
+        },
+        {
+          "tag": "{TopSellers}",
+          "changes": [
+            "Attribute description updated: filters"
+          ]
+        },
+        {
+          "tag": "{VariationStockDeliveryPeriod}",
+          "changes": [
+            "Short description changed",
+            "Syntax updated",
+            "Attribute added: display"
+          ]
+        },
+        {
+          "tag": "{VideolyScript}",
+          "changes": [
+            "Long description changed"
+          ]
+        },
+        {
+          "tag": "{VideolyVideos}",
+          "changes": [
+            "Long description changed"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-16T13:00:03Z",
       "date_label": "16 November 2026",
       "summary": "9 new tags, 117 tags updated",
