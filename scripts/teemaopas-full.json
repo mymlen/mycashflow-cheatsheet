@@ -1,8 +1,8 @@
 {
   "start_url": "https://support.mycashflow.com/fi/teemaopas",
-  "page_count": 824,
-  "unique_urls_crawled": 824,
-  "tag_page_count": 643,
+  "page_count": 831,
+  "unique_urls_crawled": 831,
+  "tag_page_count": 650,
   "errors": [],
   "pages": [
     {
@@ -17266,7 +17266,7 @@
       "h1": "{Barcode}",
       "tag": "{Barcode}",
       "shortdesc": "Tulostaa viivakoodin tai QR-koodin skannattavana kuvana.",
-      "longdesc": "Tagin avulla voit tulostaa verkkokaupan sivuille ja tilausdokumentteihin tuotteiden viivakoodeja kuvallisessa (viivakoodinlukijalla luettavassa) muodossa. Lisäksi voit käyttää tagia luomaan esim. skannattavia QR-koodeja mille tahansa verkkokaupan sivulle tai muuhun URL-osoitteeseen.",
+      "longdesc": "Tagin avulla voit tulostaa verkkokaupan sivuille ja tilausdokumentteihin tuotteiden viivakoodeja kuvallisessa (viivakoodinlukijalla luettavassa) muodossa. Lisäksi voit käyttää tagia luomaan esim. skannattavia QR-koodeja mille tahansa verkkokaupan sivulle tai muuhun URL-osoitteeseen.\nLaskun virtuaaliviivakoodin voit tulostaa kuvana, kun annat\nvalue\n-attribuutin arvoksi\n{TransactionVirtualBarcode}\n-tagin tulostaman merkkijonon ja\ntype\n-attribuutin arvoksi\ncode128\n.",
       "sections": {},
       "attribute_blocks": [
         {
@@ -25050,12 +25050,240 @@
       "error": null
     },
     {
+      "url": "https://support.mycashflow.com/fi/teemaopas/ordercosts",
+      "title": "{OrderCosts} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{OrderCosts}",
+      "tag": "{OrderCosts}",
+      "shortdesc": "Tulostaa listan tilaukseen liittyvistä kulueristä, joita voivat olla toimitus-, maksu- ja palautuskulut sekä kassamyynnissä käteismaksun senttipyöristyksestä aiheutuva kulu.",
+      "longdesc": "Tagilla ei ole oletusarvoista sisältöä, vaan listan sisältö riippuu\nhelper\n-attribuutista, jossa voi käyttää seuraavia tageja:\n{CostAmount}\n{CostLabel}\n{CostName}\n{CostTax}\n{CostTaxRate}\n{OrderCosts}\n-tagi listaa\nhelper\n-attribuutin mukaiset tiedot kustakin tilaukseen liittyvästä kuluerästä. Jos tilaukseen ei liity kuluja, tagi ei tulosta mitään.\n{OrderTotal}\n-tagilla voit tulostaa tilauksen loppusumman, johon sisältyvät tilauksen välisumma, mahdolliset alennukset sekä tilauskulut.",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "helper",
+          "description": "Määrittää yksittäisen listaelementin sisällön ja tulostusmuodon.\nSallitut arvot:\nTeksti, jossa voi olla Interface- ja HTML-merkkausta.\nhelper\n-attribuuttia on mahdollista käyttää kahdella tavalla:\nvoit kirjoittaa halutun merkkauksen suoraan attribuutin arvoksi\ntai\nvoit antaa attribuutin arvoksi viittauksen tiedostoon, joka sisältää halutun merkkauksen. Anna viittaus suhteessa teeman juurihakemistoon.\nKatso myös\nhelper\n-attribuutin tarkemmat käyttöohjeet\n."
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nVaadittu näkyvyys on aina asetettuna seuraavissa sivupohjissa:\nSivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti",
+      "syntax_block": "{OrderCosts(\n    helper: string\n)}",
+      "tables_text": [
+        "Sivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti"
+      ],
+      "error": null
+    },
+    {
+      "url": "https://support.mycashflow.com/fi/teemaopas/costamount",
+      "title": "{CostAmount} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{CostAmount}",
+      "tag": "{CostAmount}",
+      "shortdesc": "Tulostaa tilausta koskevan kuluerän määrän.",
+      "longdesc": "",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "includetax",
+          "description": "Määrittää, tulostaako tagi hinnan arvonlisäverollisena.\nSallitut arvot:\ntrue/false\n. Oletusarvo\ntrue\n."
+        },
+        {
+          "name": "exchanged",
+          "description": "Määrittää, käyttääkö tagi valuuttamuunnosta, jos asiakas on jättänyt tilauksen jollain muulla valuutalla kuin eurolla.\nexchanged\n-attribuutti toimii vain, kun käytössä on\nValuuttamuunnin\n-laajennus.\nTämä attribuutti toimii vasta, kun asiakas on jättänyt tilauksen. Voit siis käyttää attribuuttia\ntilauksen sivupohjissa\nja esimerkiksi\ntilaustuotteiden tagien\nsisällä.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n.\nArvolla\nfalse\nsisältö tulostuu aina\neuroina\n."
+        },
+        {
+          "name": "price_format",
+          "description": "Määrittää hintatiedon tulostusmuodon.\nSallitut arvot:\nstring\n(oletusarvo): Hintatieto tulostuu merkkijonona, jossa voi olla myös tagin muista attribuuteista riippuvia muotoiluja ja lisäyksiä (esim. valuuttasymboli).\ndecimal\n: Hintatieto tulostuu desimaalipistettä käyttävänä desimaalilukuna (esim.\n9.90\n), joka toimii muun muassa JavaScript-koodissa.\nJos\nprice_format:\n'decimal'\non käytössä, muut hintatiedon muotoiluattribuutit eivät vaikuta tagin tulostukseen."
+        },
+        {
+          "name": "currencysymbol",
+          "description": "Määrittää, tulostaako tagi myös valuuttasymbolin. Symboli valikoituu käytössä olevan valuutan perusteella automaattisesti.\nSallitut arvot:\ntrue/false\n. Oletusarvo\ntrue\n."
+        },
+        {
+          "name": "decimals",
+          "description": "Määrittää desimaalien tulostustarkkuuden.\nSallitut arvot:\nkokonaisluvut\n.\nOletusarvo 2 desimaalia."
+        },
+        {
+          "name": "decimalsep",
+          "description": "Määrittää desimaalierottimena toimivan merkin. Useimmiten desimaalierottimena on pilkku tai piste lokaalista riippuen.\nSallitut arvot:\nmerkki, joka toimii desimaalierottimena (esim. desimaalipiste =\ndecimalsep: '.'\n). Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa sekä Yhdysvaltain ja Kanadan dollareissa se on piste, muissa valuutoissa pilkku."
+        },
+        {
+          "name": "thousandssep",
+          "description": "Määrittää tuhaterottimena toimivan merkin.\nKansainvälisen yksikköjärjestelmän mukainen tuhaterotin on välilyönti, mutta eri maissa voi olla vanhastaan käytössä piste, pilkku tai heittomerkki. Tuhaterotin kannattaa valita kulloisenkin lokaalin mukaan.\nSallitut arvot:\nmerkki, joka toimii tuhaterottimena. Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa se on pilkku, muissa valuutoissa katkeamaton välilyönti\n&nbsp;\n.\nJos haluat tuhaterottimeksi heittomerkin, kirjoita se kokolainausmerkkien väliin:\nthousandssep: \"'\"\nJos et halua käyttää mitään tuhaterotinta, kirjoita attribuuttiin vain kaksi lainausmerkkiä tai kaksi heittomerkkiä peräkkäin:\nthousandssep: \"\"\ntai\nthousandssep: ''"
+        },
+        {
+          "name": "html",
+          "description": "Määrittää, tulostaako tagi sisällön ympärille oletusarvoisen HTML-merkkauksen.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n."
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax_block": "{\nCostAmount\n(\n\n    includetax\n:\n boolean\n,\n\n    exchanged\n:\n boolean\n,\n\n    price_format\n:\n string\n,\n\n    currencysymbol\n:\n boolean\n,\n\n    decimals\n:\n int\n,\n\n    decimalsep\n:\n string\n,\n\n    thousandssep\n:\n string\n,\n\n    html\n:\n boolean\n\n)\n}",
+      "tables_text": [],
+      "error": null
+    },
+    {
+      "url": "https://support.mycashflow.com/fi/teemaopas/costlabel",
+      "title": "{CostLabel} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{CostLabel}",
+      "tag": "{CostLabel}",
+      "shortdesc": "Tulostaa tilausta koskevan kulutyypin.",
+      "longdesc": "Tilausta voi koskea yksi tai useampi seuraavista kulutyypeistä:\nMaksukulut\nToimituskulut\nPalautuskulut\nKäteispyöristys (kassamyynnissä)",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax_block": "{\nCostLabel\n}",
+      "tables_text": [],
+      "error": null
+    },
+    {
+      "url": "https://support.mycashflow.com/fi/teemaopas/costname",
+      "title": "{CostName} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{CostName}",
+      "tag": "{CostName}",
+      "shortdesc": "Tulostaa tilauskuluja aiheuttavan toimitus- tai maksutavan nimen.",
+      "longdesc": "Tagi koskee vain toimitus- ja maksutapoja, joista aiheutuu tilauskuluja. Palautuksesta tai käteismaksun senttipyöristyksestä aiheutuvien kulujen yhteyteen tagi ei tulosta mitään.",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax_block": "{\nCostName\n}",
+      "tables_text": [],
+      "error": null
+    },
+    {
+      "url": "https://support.mycashflow.com/fi/teemaopas/costtax",
+      "title": "{CostTax} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{CostTax}",
+      "tag": "{CostTax}",
+      "shortdesc": "Tulostaa tilauksen kuluerää koskevan veron määrän.",
+      "longdesc": "",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "exchanged",
+          "description": "Määrittää, käyttääkö tagi valuuttamuunnosta, jos asiakas on jättänyt tilauksen jollain muulla valuutalla kuin eurolla.\nexchanged\n-attribuutti toimii vain, kun käytössä on\nValuuttamuunnin\n-laajennus.\nTämä attribuutti toimii vasta, kun asiakas on jättänyt tilauksen. Voit siis käyttää attribuuttia\ntilauksen sivupohjissa\nja esimerkiksi\ntilaustuotteiden tagien\nsisällä.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n.\nArvolla\nfalse\nsisältö tulostuu aina\neuroina\n."
+        },
+        {
+          "name": "price_format",
+          "description": "Määrittää hintatiedon tulostusmuodon.\nSallitut arvot:\nstring\n(oletusarvo): Hintatieto tulostuu merkkijonona, jossa voi olla myös tagin muista attribuuteista riippuvia muotoiluja ja lisäyksiä (esim. valuuttasymboli).\ndecimal\n: Hintatieto tulostuu desimaalipistettä käyttävänä desimaalilukuna (esim.\n9.90\n), joka toimii muun muassa JavaScript-koodissa.\nJos\nprice_format:\n'decimal'\non käytössä, muut hintatiedon muotoiluattribuutit eivät vaikuta tagin tulostukseen."
+        },
+        {
+          "name": "currencysymbol",
+          "description": "Määrittää, tulostaako tagi myös valuuttasymbolin. Symboli valikoituu käytössä olevan valuutan perusteella automaattisesti.\nSallitut arvot:\ntrue/false\n. Oletusarvo\ntrue\n."
+        },
+        {
+          "name": "decimals",
+          "description": "Määrittää desimaalien tulostustarkkuuden.\nSallitut arvot:\nkokonaisluvut\n.\nOletusarvo 2 desimaalia."
+        },
+        {
+          "name": "decimalsep",
+          "description": "Määrittää desimaalierottimena toimivan merkin. Useimmiten desimaalierottimena on pilkku tai piste lokaalista riippuen.\nSallitut arvot:\nmerkki, joka toimii desimaalierottimena (esim. desimaalipiste =\ndecimalsep: '.'\n). Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa sekä Yhdysvaltain ja Kanadan dollareissa se on piste, muissa valuutoissa pilkku."
+        },
+        {
+          "name": "thousandssep",
+          "description": "Määrittää tuhaterottimena toimivan merkin.\nKansainvälisen yksikköjärjestelmän mukainen tuhaterotin on välilyönti, mutta eri maissa voi olla vanhastaan käytössä piste, pilkku tai heittomerkki. Tuhaterotin kannattaa valita kulloisenkin lokaalin mukaan.\nSallitut arvot:\nmerkki, joka toimii tuhaterottimena. Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa se on pilkku, muissa valuutoissa katkeamaton välilyönti\n&nbsp;\n.\nJos haluat tuhaterottimeksi heittomerkin, kirjoita se kokolainausmerkkien väliin:\nthousandssep: \"'\"\nJos et halua käyttää mitään tuhaterotinta, kirjoita attribuuttiin vain kaksi lainausmerkkiä tai kaksi heittomerkkiä peräkkäin:\nthousandssep: \"\"\ntai\nthousandssep: ''"
+        },
+        {
+          "name": "html",
+          "description": "Määrittää, tulostaako tagi sisällön ympärille oletusarvoisen HTML-merkkauksen.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n."
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax_block": "{\nCostTax\n(\n\n    exchanged\n:\n boolean\n,\n\n    price_format\n:\n string\n,\n\n    currencysymbol\n:\n boolean\n,\n\n    decimals\n:\n int\n,\n\n    decimalsep\n:\n string\n,\n\n    thousandssep\n:\n string\n,\n\n    html\n:\n boolean\n\n)\n}",
+      "tables_text": [],
+      "error": null
+    },
+    {
+      "url": "https://support.mycashflow.com/fi/teemaopas/costtaxrate",
+      "title": "{CostTaxRate} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{CostTaxRate}",
+      "tag": "{CostTaxRate}",
+      "shortdesc": "Tulostaa tilauksen kuluerää koskevan veroprosentin.",
+      "longdesc": "",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax_block": "{\nCostTaxRate\n}",
+      "tables_text": [],
+      "error": null
+    },
+    {
       "url": "https://support.mycashflow.com/fi/teemaopas/ordertotal",
       "title": "{OrderTotal} – Teemaopas | MyCashflow Ohjekeskus",
       "h1": "{OrderTotal}",
       "tag": "{OrderTotal}",
       "shortdesc": "Tulostaa tilauksen loppusumman.",
-      "longdesc": "B2B-verkkokaupassa tilauksen loppusumman yhteydessä on ilmoitettava myös tilauksesta\nverotettava summa\n.\nTilauksen loppusummaan on laskettu mukaan tilauksen\nvälisumma\n,\ntoimitus-\nja\nmaksukulut\nsekä mahdolliset\nalennukset\n.",
+      "longdesc": "B2B-verkkokaupassa tilauksen loppusumman yhteydessä on ilmoitettava myös tilauksesta\nverotettava summa\n.\nTilauksen loppusummaan on laskettu mukaan tilauksen\nvälisumma\n,\ntoimitus-\nja\nmaksukulut\nsekä mahdolliset\nalennukset\n.\nErittelyn toimitus-, maksu- tai mahdollisista muista tilauskuluista voit tulostaa\n{OrderCosts}\n-tagin avulla.",
       "sections": {},
       "attribute_blocks": [
         {
@@ -26076,6 +26304,41 @@
       ],
       "tag_scope": "Toimii näkyvyydessä:\nmaksutapahtuma\nTagia käytetään vain\n{OrderPaymentTransactions}\n-tagin\nhelper\n-attribuutissa.",
       "syntax_block": "{TransactionCurrency}",
+      "tables_text": [],
+      "error": null
+    },
+    {
+      "url": "https://support.mycashflow.com/fi/teemaopas/transactionvirtualbarcode",
+      "title": "{TransactionVirtualBarcode} – Teemaopas | MyCashflow Ohjekeskus",
+      "h1": "{TransactionVirtualBarcode}",
+      "tag": "{TransactionVirtualBarcode}",
+      "shortdesc": "Tulostaa maksutapahtuman laskun virtuaaliviivakoodin.",
+      "longdesc": "Tagi tulostaa maksutapahtuman suomalaisen virtuaaliviivakoodin (versio 4) 54-numeroisena merkkijonona.\nTagi ei tulosta valmista viivakoodikuvaa. Kuvan voit tulostaa\n{Barcode}\n-tagilla asettamalla tämän tagin tulostaman arvon sen\nvalue\n-attribuuttiin.\nTagi tulostaa viivakoodin vain\nLasku\n- ja\nEnnakkomaksu\n-maksutapojen\navoimille maksutapahtumille. Maksetuille maksutapahtumille ja muiden maksutapojen maksutapahtumille tagi ei tulosta mitään.\nViivakoodiin koodattavat tiedot haetaan seuraavasti:\nSumma ja viitenumero haetaan maksutapahtumalta.\nEräpäivä on maksutapahtumalle tallennettu eräpäivä. Jos eräpäivää ei ole tallennettu, eräpäivä lasketaan lisäämällä maksutapahtuman päivämäärään\nexpiry\n-attribuutissa annettu määrä päiviä.\nTilinumero haetaan\niban\n-attribuutista. Jos attribuuttia ei ole annettu, tilinumero haetaan verkkokaupan yhteystiedoista samasta paikasta kuin\n{ContactBankAccount}\n-tagilla: version omista yhteystiedoista, jos ne ovat käytössä, ja muuten yleisistä asetuksista.\nJos jotakin tietoa ei voi koodata viivakoodiin oikein, tagi ei tulosta mitään. Tämä koskee seuraavia tilanteita:\nTilinumero puuttuu, se ei ole suomalainen IBAN-tilinumero tai sen tarkiste on virheellinen. Vanhamuotoista tilinumeroa ei muunneta IBAN-muotoon.\nViitenumero puuttuu, se on RF-viite tai se on yli 20 numeroa pitkä. Versio 4 ei tue RF-viitteitä.\nSumma on 0 tai negatiivinen, tai se on suurempi kuin 999 999,99 euroa.\nAnna sivupohjassa\nexpiry\n-attribuutille sama arvo kuin\n{OrderDueDate}\n-tagissa. Muuten viivakoodin eräpäivä voi poiketa laskulle tulostetusta eräpäivästä.\nViivakoodin yhteyteen on hyvä tulostaa saman maksutapahtuman viitenumero\n{TransactionReference}\n-tagilla ja summa\n{TransactionTotal}\n-tagilla.",
+      "sections": {},
+      "attribute_blocks": [
+        {
+          "name": "expiry",
+          "description": "Asettaa maksuehdon päivinä. Tagi käyttää maksuehtoa vain, jos maksutapahtumalle ei ole tallennettu eräpäivää maksutavan asetuksissa.\nSallitut arvot:\nkokonaisluku. Oletusarvo on\n0\n."
+        },
+        {
+          "name": "iban",
+          "description": "Asettaa tilinumeron, jota tagi käyttää verkkokaupan yhteystietoihin tallennetun tilinumeron sijaan.\nSallitut arvot:\nmerkkijono (suomalainen IBAN-tilinumero, esim.\n'FI79 4405 2020 0360 82'\n)"
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tag_scope": "Toimii näkyvyydessä:\nmaksutapahtuma\nTagia käytetään vain\n{OrderPaymentTransactions}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax_block": "{TransactionVirtualBarcode(\n    expiry: int,\n    iban: string\n)}",
       "tables_text": [],
       "error": null
     },
@@ -41341,7 +41604,7 @@
       "tag": "{Barcode}",
       "url": "https://support.mycashflow.com/fi/teemaopas/barcode",
       "shortdesc": "Tulostaa viivakoodin tai QR-koodin skannattavana kuvana.",
-      "longdesc": "Tagin avulla voit tulostaa verkkokaupan sivuille ja tilausdokumentteihin tuotteiden viivakoodeja kuvallisessa (viivakoodinlukijalla luettavassa) muodossa. Lisäksi voit käyttää tagia luomaan esim. skannattavia QR-koodeja mille tahansa verkkokaupan sivulle tai muuhun URL-osoitteeseen.",
+      "longdesc": "Tagin avulla voit tulostaa verkkokaupan sivuille ja tilausdokumentteihin tuotteiden viivakoodeja kuvallisessa (viivakoodinlukijalla luettavassa) muodossa. Lisäksi voit käyttää tagia luomaan esim. skannattavia QR-koodeja mille tahansa verkkokaupan sivulle tai muuhun URL-osoitteeseen.\nLaskun virtuaaliviivakoodin voit tulostaa kuvana, kun annat\nvalue\n-attribuutin arvoksi\n{TransactionVirtualBarcode}\n-tagin tulostaman merkkijonon ja\ntype\n-attribuutin arvoksi\ncode128\n.",
       "tag_scope": "Toimii näkyvyydessä:\nglobaali\nGlobaalin näkyvyyden tageja on mahdollista käyttää missä tahansa sivupohjassa ja minkä tahansa tagin sisällä.",
       "visibility": "Toimii näkyvyydessä:\nglobaali\nGlobaalin näkyvyyden tageja on mahdollista käyttää missä tahansa sivupohjassa ja minkä tahansa tagin sisällä.",
       "syntax": "{\nBarcode\n(\n\n    type\n:\n string\n,\n\n    value\n:\n string\n\n)\n}",
@@ -48902,10 +49165,232 @@
       ]
     },
     {
+      "tag": "{OrderCosts}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/ordercosts",
+      "shortdesc": "Tulostaa listan tilaukseen liittyvistä kulueristä, joita voivat olla toimitus-, maksu- ja palautuskulut sekä kassamyynnissä käteismaksun senttipyöristyksestä aiheutuva kulu.",
+      "longdesc": "Tagilla ei ole oletusarvoista sisältöä, vaan listan sisältö riippuu\nhelper\n-attribuutista, jossa voi käyttää seuraavia tageja:\n{CostAmount}\n{CostLabel}\n{CostName}\n{CostTax}\n{CostTaxRate}\n{OrderCosts}\n-tagi listaa\nhelper\n-attribuutin mukaiset tiedot kustakin tilaukseen liittyvästä kuluerästä. Jos tilaukseen ei liity kuluja, tagi ei tulosta mitään.\n{OrderTotal}\n-tagilla voit tulostaa tilauksen loppusumman, johon sisältyvät tilauksen välisumma, mahdolliset alennukset sekä tilauskulut.",
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nVaadittu näkyvyys on aina asetettuna seuraavissa sivupohjissa:\nSivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti",
+      "visibility": "Toimii näkyvyydessä:\ntilaus\nVaadittu näkyvyys on aina asetettuna seuraavissa sivupohjissa:\nSivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti",
+      "syntax": "{OrderCosts(\n    helper: string\n)}",
+      "syntax_block": "{OrderCosts(\n    helper: string\n)}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "helper",
+          "description": "Määrittää yksittäisen listaelementin sisällön ja tulostusmuodon.\nSallitut arvot:\nTeksti, jossa voi olla Interface- ja HTML-merkkausta.\nhelper\n-attribuuttia on mahdollista käyttää kahdella tavalla:\nvoit kirjoittaa halutun merkkauksen suoraan attribuutin arvoksi\ntai\nvoit antaa attribuutin arvoksi viittauksen tiedostoon, joka sisältää halutun merkkauksen. Anna viittaus suhteessa teeman juurihakemistoon.\nKatso myös\nhelper\n-attribuutin tarkemmat käyttöohjeet\n."
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": [
+        "Sivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti"
+      ]
+    },
+    {
+      "tag": "{CostAmount}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/costamount",
+      "shortdesc": "Tulostaa tilausta koskevan kuluerän määrän.",
+      "longdesc": "",
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "visibility": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax": "{\nCostAmount\n(\n\n    includetax\n:\n boolean\n,\n\n    exchanged\n:\n boolean\n,\n\n    price_format\n:\n string\n,\n\n    currencysymbol\n:\n boolean\n,\n\n    decimals\n:\n int\n,\n\n    decimalsep\n:\n string\n,\n\n    thousandssep\n:\n string\n,\n\n    html\n:\n boolean\n\n)\n}",
+      "syntax_block": "{\nCostAmount\n(\n\n    includetax\n:\n boolean\n,\n\n    exchanged\n:\n boolean\n,\n\n    price_format\n:\n string\n,\n\n    currencysymbol\n:\n boolean\n,\n\n    decimals\n:\n int\n,\n\n    decimalsep\n:\n string\n,\n\n    thousandssep\n:\n string\n,\n\n    html\n:\n boolean\n\n)\n}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "includetax",
+          "description": "Määrittää, tulostaako tagi hinnan arvonlisäverollisena.\nSallitut arvot:\ntrue/false\n. Oletusarvo\ntrue\n."
+        },
+        {
+          "name": "exchanged",
+          "description": "Määrittää, käyttääkö tagi valuuttamuunnosta, jos asiakas on jättänyt tilauksen jollain muulla valuutalla kuin eurolla.\nexchanged\n-attribuutti toimii vain, kun käytössä on\nValuuttamuunnin\n-laajennus.\nTämä attribuutti toimii vasta, kun asiakas on jättänyt tilauksen. Voit siis käyttää attribuuttia\ntilauksen sivupohjissa\nja esimerkiksi\ntilaustuotteiden tagien\nsisällä.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n.\nArvolla\nfalse\nsisältö tulostuu aina\neuroina\n."
+        },
+        {
+          "name": "price_format",
+          "description": "Määrittää hintatiedon tulostusmuodon.\nSallitut arvot:\nstring\n(oletusarvo): Hintatieto tulostuu merkkijonona, jossa voi olla myös tagin muista attribuuteista riippuvia muotoiluja ja lisäyksiä (esim. valuuttasymboli).\ndecimal\n: Hintatieto tulostuu desimaalipistettä käyttävänä desimaalilukuna (esim.\n9.90\n), joka toimii muun muassa JavaScript-koodissa.\nJos\nprice_format:\n'decimal'\non käytössä, muut hintatiedon muotoiluattribuutit eivät vaikuta tagin tulostukseen."
+        },
+        {
+          "name": "currencysymbol",
+          "description": "Määrittää, tulostaako tagi myös valuuttasymbolin. Symboli valikoituu käytössä olevan valuutan perusteella automaattisesti.\nSallitut arvot:\ntrue/false\n. Oletusarvo\ntrue\n."
+        },
+        {
+          "name": "decimals",
+          "description": "Määrittää desimaalien tulostustarkkuuden.\nSallitut arvot:\nkokonaisluvut\n.\nOletusarvo 2 desimaalia."
+        },
+        {
+          "name": "decimalsep",
+          "description": "Määrittää desimaalierottimena toimivan merkin. Useimmiten desimaalierottimena on pilkku tai piste lokaalista riippuen.\nSallitut arvot:\nmerkki, joka toimii desimaalierottimena (esim. desimaalipiste =\ndecimalsep: '.'\n). Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa sekä Yhdysvaltain ja Kanadan dollareissa se on piste, muissa valuutoissa pilkku."
+        },
+        {
+          "name": "thousandssep",
+          "description": "Määrittää tuhaterottimena toimivan merkin.\nKansainvälisen yksikköjärjestelmän mukainen tuhaterotin on välilyönti, mutta eri maissa voi olla vanhastaan käytössä piste, pilkku tai heittomerkki. Tuhaterotin kannattaa valita kulloisenkin lokaalin mukaan.\nSallitut arvot:\nmerkki, joka toimii tuhaterottimena. Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa se on pilkku, muissa valuutoissa katkeamaton välilyönti\n&nbsp;\n.\nJos haluat tuhaterottimeksi heittomerkin, kirjoita se kokolainausmerkkien väliin:\nthousandssep: \"'\"\nJos et halua käyttää mitään tuhaterotinta, kirjoita attribuuttiin vain kaksi lainausmerkkiä tai kaksi heittomerkkiä peräkkäin:\nthousandssep: \"\"\ntai\nthousandssep: ''"
+        },
+        {
+          "name": "html",
+          "description": "Määrittää, tulostaako tagi sisällön ympärille oletusarvoisen HTML-merkkauksen.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n."
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": []
+    },
+    {
+      "tag": "{CostLabel}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/costlabel",
+      "shortdesc": "Tulostaa tilausta koskevan kulutyypin.",
+      "longdesc": "Tilausta voi koskea yksi tai useampi seuraavista kulutyypeistä:\nMaksukulut\nToimituskulut\nPalautuskulut\nKäteispyöristys (kassamyynnissä)",
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "visibility": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax": "{\nCostLabel\n}",
+      "syntax_block": "{\nCostLabel\n}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": []
+    },
+    {
+      "tag": "{CostName}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/costname",
+      "shortdesc": "Tulostaa tilauskuluja aiheuttavan toimitus- tai maksutavan nimen.",
+      "longdesc": "Tagi koskee vain toimitus- ja maksutapoja, joista aiheutuu tilauskuluja. Palautuksesta tai käteismaksun senttipyöristyksestä aiheutuvien kulujen yhteyteen tagi ei tulosta mitään.",
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "visibility": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax": "{\nCostName\n}",
+      "syntax_block": "{\nCostName\n}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": []
+    },
+    {
+      "tag": "{CostTax}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/costtax",
+      "shortdesc": "Tulostaa tilauksen kuluerää koskevan veron määrän.",
+      "longdesc": "",
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "visibility": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax": "{\nCostTax\n(\n\n    exchanged\n:\n boolean\n,\n\n    price_format\n:\n string\n,\n\n    currencysymbol\n:\n boolean\n,\n\n    decimals\n:\n int\n,\n\n    decimalsep\n:\n string\n,\n\n    thousandssep\n:\n string\n,\n\n    html\n:\n boolean\n\n)\n}",
+      "syntax_block": "{\nCostTax\n(\n\n    exchanged\n:\n boolean\n,\n\n    price_format\n:\n string\n,\n\n    currencysymbol\n:\n boolean\n,\n\n    decimals\n:\n int\n,\n\n    decimalsep\n:\n string\n,\n\n    thousandssep\n:\n string\n,\n\n    html\n:\n boolean\n\n)\n}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "exchanged",
+          "description": "Määrittää, käyttääkö tagi valuuttamuunnosta, jos asiakas on jättänyt tilauksen jollain muulla valuutalla kuin eurolla.\nexchanged\n-attribuutti toimii vain, kun käytössä on\nValuuttamuunnin\n-laajennus.\nTämä attribuutti toimii vasta, kun asiakas on jättänyt tilauksen. Voit siis käyttää attribuuttia\ntilauksen sivupohjissa\nja esimerkiksi\ntilaustuotteiden tagien\nsisällä.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n.\nArvolla\nfalse\nsisältö tulostuu aina\neuroina\n."
+        },
+        {
+          "name": "price_format",
+          "description": "Määrittää hintatiedon tulostusmuodon.\nSallitut arvot:\nstring\n(oletusarvo): Hintatieto tulostuu merkkijonona, jossa voi olla myös tagin muista attribuuteista riippuvia muotoiluja ja lisäyksiä (esim. valuuttasymboli).\ndecimal\n: Hintatieto tulostuu desimaalipistettä käyttävänä desimaalilukuna (esim.\n9.90\n), joka toimii muun muassa JavaScript-koodissa.\nJos\nprice_format:\n'decimal'\non käytössä, muut hintatiedon muotoiluattribuutit eivät vaikuta tagin tulostukseen."
+        },
+        {
+          "name": "currencysymbol",
+          "description": "Määrittää, tulostaako tagi myös valuuttasymbolin. Symboli valikoituu käytössä olevan valuutan perusteella automaattisesti.\nSallitut arvot:\ntrue/false\n. Oletusarvo\ntrue\n."
+        },
+        {
+          "name": "decimals",
+          "description": "Määrittää desimaalien tulostustarkkuuden.\nSallitut arvot:\nkokonaisluvut\n.\nOletusarvo 2 desimaalia."
+        },
+        {
+          "name": "decimalsep",
+          "description": "Määrittää desimaalierottimena toimivan merkin. Useimmiten desimaalierottimena on pilkku tai piste lokaalista riippuen.\nSallitut arvot:\nmerkki, joka toimii desimaalierottimena (esim. desimaalipiste =\ndecimalsep: '.'\n). Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa sekä Yhdysvaltain ja Kanadan dollareissa se on piste, muissa valuutoissa pilkku."
+        },
+        {
+          "name": "thousandssep",
+          "description": "Määrittää tuhaterottimena toimivan merkin.\nKansainvälisen yksikköjärjestelmän mukainen tuhaterotin on välilyönti, mutta eri maissa voi olla vanhastaan käytössä piste, pilkku tai heittomerkki. Tuhaterotin kannattaa valita kulloisenkin lokaalin mukaan.\nSallitut arvot:\nmerkki, joka toimii tuhaterottimena. Oletusarvo määräytyy asiakkaan valitseman valuutan mukaan: punnissa se on pilkku, muissa valuutoissa katkeamaton välilyönti\n&nbsp;\n.\nJos haluat tuhaterottimeksi heittomerkin, kirjoita se kokolainausmerkkien väliin:\nthousandssep: \"'\"\nJos et halua käyttää mitään tuhaterotinta, kirjoita attribuuttiin vain kaksi lainausmerkkiä tai kaksi heittomerkkiä peräkkäin:\nthousandssep: \"\"\ntai\nthousandssep: ''"
+        },
+        {
+          "name": "html",
+          "description": "Määrittää, tulostaako tagi sisällön ympärille oletusarvoisen HTML-merkkauksen.\nSallitut arvot:\ntrue/false\n. Oletusarvo\nfalse\n."
+        },
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": []
+    },
+    {
+      "tag": "{CostTaxRate}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/costtaxrate",
+      "shortdesc": "Tulostaa tilauksen kuluerää koskevan veroprosentin.",
+      "longdesc": "",
+      "tag_scope": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "visibility": "Toimii näkyvyydessä:\ntilaus\nTagia käytetään vain\n{OrderCosts}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax": "{\nCostTaxRate\n}",
+      "syntax_block": "{\nCostTaxRate\n}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": []
+    },
+    {
       "tag": "{OrderTotal}",
       "url": "https://support.mycashflow.com/fi/teemaopas/ordertotal",
       "shortdesc": "Tulostaa tilauksen loppusumman.",
-      "longdesc": "B2B-verkkokaupassa tilauksen loppusumman yhteydessä on ilmoitettava myös tilauksesta\nverotettava summa\n.\nTilauksen loppusummaan on laskettu mukaan tilauksen\nvälisumma\n,\ntoimitus-\nja\nmaksukulut\nsekä mahdolliset\nalennukset\n.",
+      "longdesc": "B2B-verkkokaupassa tilauksen loppusumman yhteydessä on ilmoitettava myös tilauksesta\nverotettava summa\n.\nTilauksen loppusummaan on laskettu mukaan tilauksen\nvälisumma\n,\ntoimitus-\nja\nmaksukulut\nsekä mahdolliset\nalennukset\n.\nErittelyn toimitus-, maksu- tai mahdollisista muista tilauskuluista voit tulostaa\n{OrderCosts}\n-tagin avulla.",
       "tag_scope": "Toimii näkyvyydessä:\ntilaus\nVaadittu näkyvyys on aina asetettuna seuraavissa sivupohjissa:\nSivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti",
       "visibility": "Toimii näkyvyydessä:\ntilaus\nVaadittu näkyvyys on aina asetettuna seuraavissa sivupohjissa:\nSivupohjat\nKiitos tilauksesta -sivu\nTilausvahvistus\nToimitusvahvistus\nToimitus viivästyy -ilmoitus\nValmis noudettavaksi -ilmoitus\nMaksuvahvistus\nOdotamme maksuasi -muistutus\nTilaus on peruttu -ilmoitus\nKuitti\nLähetyslista\nOsoitekortti",
       "syntax": "{OrderTotal(\n    currencysymbol: boolean,\n    decimals: int,\n    decimalsep: string,\n    exchanged: boolean,\n    includetax: boolean,\n    thousandssep: string,\n    html: boolean,\n    price_format: string\n)}",
@@ -49888,6 +50373,40 @@
       "syntax_block": "{TransactionCurrency}",
       "attributes": "",
       "attribute_blocks": [
+        {
+          "name": "before / after",
+          "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."
+        },
+        {
+          "name": "escape",
+          "description": "Lisää tagin tulostamaan sisältöön pakomerkit, jotta sisältöä on helpompi käyttää\nJavaScript-koodissa\ntai JSON-objekteissa.\nSallitut arvot:\ntrue\n: attribuutti lisää pakomerkit ennen lainausmerkkejä\nfalse\n: attribuutti ei tee mitään\njson\n: attribuutti lisää tulostukseen pakomerkit, joiden avulla sisältöä voi käyttää JSON-merkkauksessa."
+        },
+        {
+          "name": "or",
+          "description": "Määrittää vaihtoehtoisen sisällön, joka näkyy, jos tagi ei itse tuota mitään sisältöä.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.\nor:\n'Sisältöä ei löytynyt.'"
+        }
+      ],
+      "tables_preview": []
+    },
+    {
+      "tag": "{TransactionVirtualBarcode}",
+      "url": "https://support.mycashflow.com/fi/teemaopas/transactionvirtualbarcode",
+      "shortdesc": "Tulostaa maksutapahtuman laskun virtuaaliviivakoodin.",
+      "longdesc": "Tagi tulostaa maksutapahtuman suomalaisen virtuaaliviivakoodin (versio 4) 54-numeroisena merkkijonona.\nTagi ei tulosta valmista viivakoodikuvaa. Kuvan voit tulostaa\n{Barcode}\n-tagilla asettamalla tämän tagin tulostaman arvon sen\nvalue\n-attribuuttiin.\nTagi tulostaa viivakoodin vain\nLasku\n- ja\nEnnakkomaksu\n-maksutapojen\navoimille maksutapahtumille. Maksetuille maksutapahtumille ja muiden maksutapojen maksutapahtumille tagi ei tulosta mitään.\nViivakoodiin koodattavat tiedot haetaan seuraavasti:\nSumma ja viitenumero haetaan maksutapahtumalta.\nEräpäivä on maksutapahtumalle tallennettu eräpäivä. Jos eräpäivää ei ole tallennettu, eräpäivä lasketaan lisäämällä maksutapahtuman päivämäärään\nexpiry\n-attribuutissa annettu määrä päiviä.\nTilinumero haetaan\niban\n-attribuutista. Jos attribuuttia ei ole annettu, tilinumero haetaan verkkokaupan yhteystiedoista samasta paikasta kuin\n{ContactBankAccount}\n-tagilla: version omista yhteystiedoista, jos ne ovat käytössä, ja muuten yleisistä asetuksista.\nJos jotakin tietoa ei voi koodata viivakoodiin oikein, tagi ei tulosta mitään. Tämä koskee seuraavia tilanteita:\nTilinumero puuttuu, se ei ole suomalainen IBAN-tilinumero tai sen tarkiste on virheellinen. Vanhamuotoista tilinumeroa ei muunneta IBAN-muotoon.\nViitenumero puuttuu, se on RF-viite tai se on yli 20 numeroa pitkä. Versio 4 ei tue RF-viitteitä.\nSumma on 0 tai negatiivinen, tai se on suurempi kuin 999 999,99 euroa.\nAnna sivupohjassa\nexpiry\n-attribuutille sama arvo kuin\n{OrderDueDate}\n-tagissa. Muuten viivakoodin eräpäivä voi poiketa laskulle tulostetusta eräpäivästä.\nViivakoodin yhteyteen on hyvä tulostaa saman maksutapahtuman viitenumero\n{TransactionReference}\n-tagilla ja summa\n{TransactionTotal}\n-tagilla.",
+      "tag_scope": "Toimii näkyvyydessä:\nmaksutapahtuma\nTagia käytetään vain\n{OrderPaymentTransactions}\n-tagin\nhelper\n-attribuutissa.",
+      "visibility": "Toimii näkyvyydessä:\nmaksutapahtuma\nTagia käytetään vain\n{OrderPaymentTransactions}\n-tagin\nhelper\n-attribuutissa.",
+      "syntax": "{TransactionVirtualBarcode(\n    expiry: int,\n    iban: string\n)}",
+      "syntax_block": "{TransactionVirtualBarcode(\n    expiry: int,\n    iban: string\n)}",
+      "attributes": "",
+      "attribute_blocks": [
+        {
+          "name": "expiry",
+          "description": "Asettaa maksuehdon päivinä. Tagi käyttää maksuehtoa vain, jos maksutapahtumalle ei ole tallennettu eräpäivää maksutavan asetuksissa.\nSallitut arvot:\nkokonaisluku. Oletusarvo on\n0\n."
+        },
+        {
+          "name": "iban",
+          "description": "Asettaa tilinumeron, jota tagi käyttää verkkokaupan yhteystietoihin tallennetun tilinumeron sijaan.\nSallitut arvot:\nmerkkijono (suomalainen IBAN-tilinumero, esim.\n'FI79 4405 2020 0360 82'\n)"
+        },
         {
           "name": "before / after",
           "description": "Näillä kahdella attribuutilla voit määrittää sisällön, joka tulostuu ennen tagin tuottamaa sisältöä tai sen jälkeen.\nSallitut arvot:\nteksti, jossa voi olla HTML- ja Interface-merkkausta.\nEsim.:\nbefore:\n'<p>Tämä merkkaus näkyy ennen tagin omaa sisältöä.</p>'\nafter:\n'<p>Tämä taas näkyy tagin oman sisällön jälkeen.</p>'\nJos tagi ei tuota mitään sisältöä, myöskään\nbefore\n- ja\nafter\n-attribuuttien sisältö ei tulostu."

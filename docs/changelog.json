@@ -1,6 +1,56 @@
 {
   "entries": [
     {
+      "date": "2026-12-14T21:01:09Z",
+      "date_label": "14 December 2026",
+      "summary": "7 new tags, 2 tags updated",
+      "added": [
+        {
+          "tag": "{CostAmount}",
+          "message": "New tag {CostAmount} appeared in the theme guide."
+        },
+        {
+          "tag": "{CostLabel}",
+          "message": "New tag {CostLabel} appeared in the theme guide."
+        },
+        {
+          "tag": "{CostName}",
+          "message": "New tag {CostName} appeared in the theme guide."
+        },
+        {
+          "tag": "{CostTaxRate}",
+          "message": "New tag {CostTaxRate} appeared in the theme guide."
+        },
+        {
+          "tag": "{CostTax}",
+          "message": "New tag {CostTax} appeared in the theme guide."
+        },
+        {
+          "tag": "{OrderCosts}",
+          "message": "New tag {OrderCosts} appeared in the theme guide."
+        },
+        {
+          "tag": "{TransactionVirtualBarcode}",
+          "message": "New tag {TransactionVirtualBarcode} appeared in the theme guide."
+        }
+      ],
+      "removed": [],
+      "updated": [
+        {
+          "tag": "{Barcode}",
+          "changes": [
+            "Long description changed"
+          ]
+        },
+        {
+          "tag": "{OrderTotal}",
+          "changes": [
+            "Long description changed"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07T15:28:12Z",
       "date_label": "7 December 2026",
       "summary": "3 new tags, 22 tags updated",
